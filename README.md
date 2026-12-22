@@ -1,6 +1,10 @@
-# Desafio Backend - ASCII Soluções em Tecnologia
+# API REST de produtos
+
+[![Testes](https://github.com/eduardoVL123/API-REST-ascii/actions/workflows/testes.yml/badge.svg)](https://github.com/eduardoVL123/API-REST-ascii/actions/workflows/testes.yml)
 
 API REST desenvolvida para o desafio de backend da ASCII. O objetivo foi criar um CRUD completo para gerenciar produtos, seguindo as melhores práticas de arquitetura de software, incluindo separação de camadas, validação de dados, documentação e testes unitários.
+
+![Documentação da API no Swagger](docs/swagger.png)
 
 ## ✨ Recursos Implementados
 
@@ -11,7 +15,7 @@ Este projeto cumpre todos os requisitos obrigatórios e diferenciais propostos:
 -   **Banco de Dados:** Integração com PostgreSQL utilizando o ORM **Prisma**.
 -   **Validação de Dados:** Uso de DTOs (`class-validator` e `class-transformer`) para garantir que os dados de entrada sejam válidos.
 -   **Documentação:** API documentada com **Swagger (OpenAPI)**.
--   **Testes:** Testes unitários para a camada de serviço (`ProdutoService`) utilizing **Jest**.
+-   **Testes:** Testes unitários para a camada de serviço (`ProdutoService`) com **Jest**.
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -38,13 +42,12 @@ Siga os passos abaixo para executar a aplicação na sua máquina.
 
 1.  **Clone o repositório:**
     ```bash
-    # Substitua pela URL do seu repositório público no GitHub
-    git clone [https://github.com/seu-usuario/desafio-backend-ascii.git](https://github.com/seu-usuario/desafio-backend-ascii.git)
+    git clone https://github.com/eduardoVL123/API-REST-ascii.git
     ```
 
 2.  **Entre na pasta do projeto:**
     ```bash
-    cd desafio-backend-ascii
+    cd API-REST-ascii
     ```
 
 3.  **Instale as dependências:**
@@ -53,7 +56,7 @@ Siga os passos abaixo para executar a aplicação na sua máquina.
     ```
 
 4.  **Configure o Banco de Dados (.env):**
-    Crie um arquivo chamado `.env` na raiz do projeto. Você pode copiar o conteúdo do seu arquivo `.env` local, que deve se parecer com isto:
+    Crie um arquivo chamado `.env` na raiz do projeto. Exemplo:
 
     ```env
     # Certifique-se de que o usuário, senha, porta e nome do banco correspondem à sua configuração local do PostgreSQL.
@@ -92,11 +95,13 @@ Para verificar a integridade da lógica de negócio na camada de serviço, execu
 
 ```bash
 npm test
-Você verá o resultado dos testes passando no terminal, similar a: Tests: 6 passed, 6 total
 ```
+
+São 6 testes unitários, que também rodam no GitHub Actions a cada push.
+
 ## 📖 Documentação da API (Swagger)
 Com o servidor rodando (npx nodemon), você pode acessar a documentação interativa da API no seu navegador:
 
 http://localhost:3000/api-docs
 
-Nesta página, você pode ver todos os endpoints, seus parâmetros, o que eles esperam de entrada (body) e quais são as respostas possíveis. Você também pode usar o botão "Try it out" para testar a API diretamente do navegado
+Nesta página, você pode ver todos os endpoints, seus parâmetros, o que eles esperam de entrada (body) e quais são as respostas possíveis. Você também pode usar o botão "Try it out" para testar a API diretamente do navegador
